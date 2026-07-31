@@ -1,0 +1,197 @@
+:root {
+  --primary-color: #2563eb;
+  --text-color: #1e1e2f;
+  --text-secondary-color: #f3f0f0;
+  --primary-shadow: #8a795d;
+  --secondary-shadow: #3d3d3d;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  font-family: "Poppins";
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+section {
+  border-bottom: 1px solid;
+  padding: 2rem 0;
+}
+
+section h2 {
+  text-align: center;
+  font-weight: 600;
+  color: var(--primary-color );
+  padding: 0 0 2rem 0;
+}
+
+.button {
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 10px;
+  color: var(--text-secondary-color);
+  background-color: var(--primary-color);
+  font-weight: 600;
+}
+
+.button-secondary {
+  padding: 0.7rem 1.5rem;
+  border: var(--primary-color);
+  border-radius: 10px;
+  color: var(--primary-color);
+  background-color: var(--text-secondary-color);
+  font-weight: 600;
+}
+
+/* HEADER STYLE */
+header {
+  padding: 1rem 0;
+  box-shadow: 0 0 10px var(--primary-shadow);
+  position: sticky;
+  top: 0;
+  background-color: white;
+  z-index: 99;
+}
+
+.header-items {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+header nav {
+  display: none;
+}
+
+header nav a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 500;
+}
+
+header nav a:hover {
+  color: var(--primary-color);
+  transform: scale(1.1) rotate(-2deg) translate(0, -5px);
+  transition: all 200ms linear;
+}
+
+header .logo {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+header .actions {
+  display: flex;
+  gap: 1rem;
+}
+
+/* HERO STYLES */
+.hero-image {
+  max-width: 100%;
+  height: auto;
+  box-shadow: 0.5rem 0.5rem 15px var(--primary-shadow);
+  border-radius: 15px;
+}
+
+.hero-items .hero-content h1 span {
+  color: var(--primary-color);
+}
+
+.hero-items .hero-content p {
+  padding: 1rem;
+  text-align: justify;
+  color: var(--primary-shadow);
+}
+
+.hero-btn {
+  display: flex;
+  gap: 1rem;
+}
+
+.hero-btn button:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+/* BENEFITS STYLES */
+#benefits {
+  background-color: #a8bbe4ce;
+}
+.benefit-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.benefit-card i {
+  background-color: var(--primary-color);
+  font-size: 1.5rem;
+  color: var(--text-secondary-color);
+  height: 3rem;
+  width: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.benefit-card p {
+  color: var(--secondary-shadow);
+}
+
+.benefit-items {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+
+/* FEATURED PRODUCTS STYLES */
+.featured-products .card img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+
+@media (min-width: 768px) {
+  header nav {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .hero-items {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .hero-image {
+    max-width: 50%;
+  }
+
+  .benefit-items {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+}
