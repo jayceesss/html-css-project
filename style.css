@@ -1,5 +1,6 @@
 :root {
   --primary-color: #2563eb;
+  --price-color: rgb(4, 104, 4);
   --text-color: #1e1e2f;
   --text-secondary-color: #f3f0f0;
   --primary-shadow: #8a795d;
@@ -43,6 +44,24 @@ section h2 {
   border-radius: 10px;
   color: var(--text-secondary-color);
   background-color: var(--primary-color);
+  font-weight: 600;
+}
+
+.cart-button {
+  padding: 0.5rem 1.5rem;
+  border: none;
+  border-radius: 20px;
+  color: var(--text-secondary-color);
+  background-color: var(--primary-color);
+  font-weight: 600;
+}
+
+.cart-button:hover {
+  padding: 0.5rem 1.5rem;
+  border: 1px solid var(--primary-color);
+  border-radius: 20px;
+  color: var(--primary-color);
+  background-color: var(--text-secondary-color);
   font-weight: 600;
 }
 
@@ -162,12 +181,53 @@ header .actions {
 
 
 /* FEATURED PRODUCTS STYLES */
-.featured-products .card img {
-  max-width: 100%;
-  height: auto;
+.featured-products {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
 }
 
+.featured-products .card {
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 1px 3px 5px var(--primary-shadow);
+  transition: all ease 0.3s;
+}
 
+.featured-products .card:hover{
+  box-shadow: 1px 3px 10px var(--primary-shadow);
+}
+
+.featured-products .card img {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.featured-products .card .content {
+  padding: 1rem 2rem;
+  background-color: #a1b9ec36;
+}
+
+.featured-products .card .content h4 {
+  color: var(--primary-color);
+}
+
+.featured-products .card .content .price {
+  color: var(--price-color);
+}
+
+.featured-products .card .content .price span {
+  color: red;
+  text-decoration: line-through;
+}
+
+.featured-products .card .content .actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+}
 
 @media (min-width: 768px) {
   header nav {
@@ -194,4 +254,19 @@ header .actions {
     align-items: center;
   }
 
+  .featured-products {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  }
+
+}
+
+
+@media (min-width: 1200px) {
+  .featured-products {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+  }
 }
